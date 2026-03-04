@@ -1,0 +1,8 @@
+mcp
+fastmcp
+langchain
+langchain-groq
+langgraph
+langchain-mcp-adapters
+streamlit
+python-dotenv
